@@ -1,0 +1,14 @@
+Hello
+Help
+No
+Stop
+ThankYou
+Yes
+call
+eat
+i_love_you
+left
+right
+sorry
+wait
+where
